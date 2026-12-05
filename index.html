@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heba Tullah Elshabrawy - .NET Backend Developer Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'baby-blue': '#89cff0',
+                        'royal-blue': '#3b82f6',
+                        'baby-pink': '#fbcfe8',
+                        'soft-pink': '#f472b6',
+                        'deep-blue': '#0f172a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .pink-blue-glow {
+            box-shadow: 0 0 35px -5px rgba(244, 114, 182, 0.4), 0 0 25px -5px rgba(137, 207, 240, 0.35);
+        }
+    </style>
+</head>
+<body class="bg-[#0b1329] text-slate-200 font-sans antialiased selection:bg-pink-300 selection:text-slate-900">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 w-full z-50 bg-[#0b1329]/80 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight text-white hover:text-baby-pink transition-colors">
+                Heba<span class="text-baby-blue">.</span>Dev
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-baby-pink transition-colors">About</a>
+                <a href="#skills" class="hover:text-baby-blue transition-colors">Skills</a>
+                <a href="#training" class="hover:text-baby-pink transition-colors">Training</a>
+                <a href="#experience" class="hover:text-baby-blue transition-colors">Education</a>
+                <a href="#contact" class="hover:text-baby-pink transition-colors">Contact</a>
+            </nav>
+
+            <a href="#contact" class="px-5 py-2 text-xs font-semibold text-slate-900 bg-gradient-to-r from-baby-blue to-baby-pink hover:opacity-90 rounded-full transition-all shadow-lg shadow-pink-500/20">
+                Get in Touch
+            </a>
+        </div>
+    </header>
+
+    <main class="pt-24 max-w-6xl mx-auto px-6 space-y-32">
+
+        <!-- Hero Section -->
+        <section id="about" class="py-12 md:py-20 flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+            <div class="space-y-6 max-w-2xl text-center md:text-left">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/10 border border-pink-400/30 text-baby-pink text-xs font-medium">
+                    <span class="w-2 h-2 rounded-full bg-baby-pink animate-pulse"></span>
+                    Open to Backend Opportunities
+                </div>
+
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight leading-tight">
+                    Hello, I'm <span class="bg-gradient-to-r from-royal-blue via-baby-blue to-baby-pink bg-clip-text text-transparent">Heba Tullah</span>
+                </h1>
+
+                <p class="text-lg text-slate-300 leading-relaxed">
+                    Computer Engineering Student at Al-Azhar University and aspiring Backend Developer. I focus on <span class="text-baby-blue font-semibold">C# & .NET</span>, with a solid grounding in <span class="text-baby-pink font-semibold">OOP, Advanced C# and databases</span>, and I'm eager to sharpen my problem-solving through real software projects.
+                </p>
+
+                <div class="flex items-center justify-center md:justify-start gap-4 pt-4">
+                    <a href="#skills" class="px-6 py-3 bg-gradient-to-r from-blue-600 to-royal-blue hover:from-blue-500 hover:to-blue-400 text-white font-semibold rounded-xl transition-all shadow-md shadow-blue-500/20">
+                        View Skills
+                    </a>
+                    <a href="https://linkedin.com/in/heba-serag-b21981319" target="_blank" rel="noopener noreferrer" class="px-6 py-3 border border-pink-300/40 text-baby-pink hover:bg-pink-500/10 font-semibold rounded-xl transition-all flex items-center gap-2">
+                        <i data-lucide="linkedin" class="w-4 h-4"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <!-- Glowing Circular Avatar Container -->
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-gradient-to-r from-baby-blue via-royal-blue to-baby-pink rounded-full blur-md opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-pulse"></div>
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-[#0b1329] pink-blue-glow bg-slate-900 flex items-center justify-center">
+                    <!-- Replace 'image/me.jpeg' with your actual image path -->
+                    <img src="image/heba.jpg" alt="Heba Tullah Elshabrawy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="space-y-8">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-bold text-white tracking-tight">Technical Skills</h2>
+                <p class="text-baby-blue/80 text-sm mt-1">Technologies and core tools I work with.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Backend -->
+                <div class="p-6 bg-slate-900/60 border border-slate-800 rounded-2xl space-y-4 hover:border-baby-blue/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-400/20 flex items-center justify-center text-baby-blue">
+                        <i data-lucide="server" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Backend Technologies</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800/90 text-baby-blue text-xs font-medium rounded-lg border border-slate-700">C#</span>
+                        <span class="px-3 py-1 bg-slate-800/90 text-baby-blue text-xs font-medium rounded-lg border border-slate-700">C++</span>
+                        <span class="px-3 py-1 bg-slate-800/90 text-baby-blue text-xs font-medium rounded-lg border border-slate-700">ASP.NET Core</span>
+                        <span class="px-3 py-1 bg-slate-800/90 text-baby-blue text-xs font-medium rounded-lg border border-slate-700">Entity Framework Core</span>
+                    </div>
+                </div>
+
+                <!-- Databases & Core Concepts -->
+                <div class="p-6 bg-slate-900/60 border border-slate-800 rounded-2xl space-y-4 hover:border-baby-pink/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-pink-500/10 border border-pink-400/20 flex items-center justify-center text-baby-pink">
+                        <i data-lucide="database" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Database & Core Concepts</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800/90 text-pink-200 text-xs font-medium rounded-lg border border-slate-700">SQL Server</span>
+                        <span class="px-3 py-1 bg-slate-800/90 text-pink-200 text-xs font-medium rounded-lg border border-slate-700">OOP</span>
+                        <span class="px-3 py-1 bg-slate-800/90 text-pink-200 text-xs font-medium rounded-lg border border-slate-700">Data Structures & Algorithms</span>
+                    </div>
+                </div>
+
+                <!-- Web & Tools -->
+                <div class="p-6 bg-slate-900/60 border border-slate-800 rounded-2xl space-y-4 hover:border-baby-blue/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-400/20 flex items-center justify-center text-baby-blue">
+                        <i data-lucide="code-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Web & Tools</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800/90 text-baby-blue text-xs font-medium rounded-lg border border-slate-700">HTML</span>
+                        <span class="px-3 py-1 bg-slate-800/90 text-baby-blue text-xs font-medium rounded-lg border border-slate-700">CSS</span>
+                        <span class="px-3 py-1 bg-slate-800/90 text-baby-blue text-xs font-medium rounded-lg border border-slate-700">Visual Studio</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Training Section -->
+        <section id="training" class="space-y-8">
+            <div>
+                <h2 class="text-3xl font-bold text-white tracking-tight">Technical Training</h2>
+                <p class="text-baby-blue/80 text-sm mt-1">Self-study path that built my .NET foundation.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <div class="group bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-baby-blue/50 transition-all flex flex-col justify-between p-6 space-y-4">
+                    <div class="space-y-3">
+                        <span class="text-xs font-semibold text-baby-blue uppercase tracking-wider">Self-study via YouTube</span>
+                        <h3 class="text-xl font-bold text-white group-hover:text-baby-blue transition-colors">C# Fundamentals</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Learned the core building blocks of C# and programming concepts that everything else builds on.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800/80">
+                        <span class="px-2 py-0.5 bg-blue-950/60 text-baby-blue text-[11px] font-medium rounded border border-blue-800/50">C#</span>
+                    </div>
+                </div>
+
+                <div class="group bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-baby-pink/50 transition-all flex flex-col justify-between p-6 space-y-4">
+                    <div class="space-y-3">
+                        <span class="text-xs font-semibold text-baby-pink uppercase tracking-wider">Self-study via YouTube</span>
+                        <h3 class="text-xl font-bold text-white group-hover:text-baby-pink transition-colors">Object-Oriented Programming</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Studied OOP principles to design clean, reusable and well-structured code.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800/80">
+                        <span class="px-2 py-0.5 bg-pink-950/60 text-baby-pink text-[11px] font-medium rounded border border-pink-800/50">OOP</span>
+                    </div>
+                </div>
+
+                <div class="group bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-baby-blue/50 transition-all flex flex-col justify-between p-6 space-y-4">
+                    <div class="space-y-3">
+                        <span class="text-xs font-semibold text-baby-blue uppercase tracking-wider">Self-study via YouTube</span>
+                        <h3 class="text-xl font-bold text-white group-hover:text-baby-blue transition-colors">Advanced C#</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Went deeper into advanced C# topics to prepare for backend development with .NET.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800/80">
+                        <span class="px-2 py-0.5 bg-blue-950/60 text-baby-blue text-[11px] font-medium rounded border border-blue-800/50">Advanced C#</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Summary, Languages & Education Section -->
+        <section id="experience" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Summary & Languages -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i data-lucide="user" class="text-baby-pink"></i> Professional Summary
+                </h2>
+                <div class="p-6 bg-slate-900/60 border border-slate-800 rounded-2xl space-y-3">
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Computer Engineering student at Al-Azhar University interested in backend development with C# and .NET. Studied OOP and Advanced C#, with foundational knowledge of programming concepts and databases.
+                    </p>
+                </div>
+
+                <h2 class="text-2xl font-bold text-white flex items-center gap-2 pt-2">
+                    <i data-lucide="languages" class="text-baby-blue"></i> Languages
+                </h2>
+                <div class="p-6 bg-slate-900/60 border border-slate-800 rounded-2xl">
+                    <ul class="text-xs text-slate-300 space-y-2 list-disc list-inside">
+                        <li>Arabic: Native</li>
+                        <li>English: Intermediate</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i data-lucide="graduation-cap" class="text-baby-blue"></i> Education
+                </h2>
+                <div class="p-6 bg-slate-900/60 border border-slate-800 rounded-2xl space-y-3">
+                    <span class="text-xs text-baby-pink font-mono">Expected Graduation: 2027</span>
+                    <h3 class="text-lg font-bold text-white">Faculty of Engineering, Electrical Engineering</h3>
+                    <p class="text-sm font-medium text-baby-blue">Al-Azhar University, Egypt</p>
+                    <p class="text-xs text-slate-300">Computer Engineering Division.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-12 bg-gradient-to-br from-slate-900 via-slate-900/90 to-blue-950/40 border border-slate-800 rounded-3xl p-8 md:p-12 text-center space-y-6 pink-blue-glow">
+            <h2 class="text-3xl font-extrabold text-white">Get In Touch</h2>
+            <p class="text-slate-300 max-w-xl mx-auto text-sm leading-relaxed">
+                Feel free to reach out for backend roles, internships, collaboration, or any queries!
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+                <a href="mailto:lamiaasirag500@gmail.com" class="px-6 py-3 bg-gradient-to-r from-baby-blue to-royal-blue text-slate-900 font-bold rounded-xl transition-transform hover:scale-105 flex items-center gap-2">
+                    <i data-lucide="mail" class="w-4 h-4"></i> Email Me
+                </a>
+                <a href="tel:+201016566951" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold rounded-xl transition-all border border-slate-700 flex items-center gap-2">
+                    <i data-lucide="phone" class="w-4 h-4"></i> +20 101 656 6951
+                </a>
+                <a href="https://linkedin.com/in/heba-serag-b21981319" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold rounded-xl transition-all border border-slate-700 flex items-center gap-2">
+                    <i data-lucide="linkedin" class="w-4 h-4"></i> LinkedIn
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mt-20 border-t border-slate-800/80 py-8 text-center text-xs text-slate-400">
+        <p>© 2026 Heba Tullah Elshabrawy. Built with precision, performance & care.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
